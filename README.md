@@ -9,5 +9,5 @@
 
 ## منابع نقشه و اجزای همراه
 - مرزهای کشورها: [Natural Earth، مقیاس ۱:۵۰ میلیون](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/) (public domain).
-- سایه‌روشن ارتفاعات: مشتق از [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/)؛ Mapzen و تأمین‌کنندگان دادهٔ ارتفاعی آن؛ [اطلاعات منبع و انتساب](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
+- مرز استان‌ها: [Natural Earth، مقیاس ۱:۱۰ میلیون](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/) (public domain). نقشه طراحی برداری ایزومتریک دارد و فاقد بافت ارتفاعی است.
 - موتور سه‌بعدی: Three.js r160، تحت MIT. قلم: Vazirmatn، تحت SIL Open Font License 1.1. متن مجوزها در پوشهٔ `notices` آمده است.
